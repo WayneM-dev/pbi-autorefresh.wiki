@@ -1,3 +1,1 @@
-This extension is limited to https://powerbi.microsoft.com and will not function on any other website.
-This extension does not collect or share personally identifiable information or user activity.
-This extension uses "tabs" and "chrome sync storage" to store user refresh settings per report.
+This extension is limited to https://powerbi.microsoft.com and will not function on any other website. No personally identifiable information or user activity is collected or monitored. "Tabs" and "chrome sync storage" are used to store user refresh settings per report and are therefore contained within the extension.
