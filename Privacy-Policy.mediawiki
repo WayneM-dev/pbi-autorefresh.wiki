@@ -1,5 +1,3 @@
-This extension does not collect user data or monitor user specific activity.
-
-Accesses the title of the current Power BI report and saves the 'refresh interval' value and whether the refresh function is enabled or not, to Chrome sync storage. No user or report information is published externally.
-
-we use cookies and similar technologies (e.g., pixels and ad tags) to collect data (e.g., device IDs) to recognize you and your device(s) on, off and across different services and devices where you have engaged with our Services. We also allow some others to use cookies as described in our Cookie Policy. If you are outside the Designated Countries, we also collect (or rely on others who collect) information about your device
+This extension is limited to https://powerbi.microsoft.com and will not function on any other website.
+This extension does not collect or share personally identifiable information or user activity.
+This extension uses "tabs" and "chrome sync storage" to store user refresh settings per report.
